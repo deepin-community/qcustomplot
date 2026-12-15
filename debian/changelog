@@ -1,3 +1,9 @@
+qcustomplot (2.1.0+dfsg1-3.1deepin1) unstable; urgency=medium
+
+  * Bump version to 2.1.0+dfsg1-3.1deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:34:07 +0800
+
 qcustomplot (2.1.0+dfsg1-3.1) unstable; urgency=medium
 
   * Non-maintainer upload.
